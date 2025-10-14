@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "487497534763",
+    "project_id": "hut-anggota-komunitas",
+    "storage_bucket": "hut-anggota-komunitas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487497534763:android:1821128fdf8a967fd9c96e",
+        "android_client_info": {
+          "package_name": "com.example.uts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgNn7WBZihDAISJC4WvK71Gn3RVEA206w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

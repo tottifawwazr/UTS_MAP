@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">UTS</string>
+
+    <!-- Ganti dengan API key milikmu -->
+    <string name="google_maps_key">YOUR_API_KEY_HERE</string>
 </resources>

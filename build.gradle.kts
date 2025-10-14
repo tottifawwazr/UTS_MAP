@@ -1,8 +1,9 @@
 plugins {
-    // Versi boleh kamu sesuaikan kalau Android Studio menyarankan yang lebih baru
+    // Versi boleh kamu sesuaikan jika Android Studio menyarankan yang lebih baru
     id("com.android.application") version "8.6.0" apply false
     id("org.jetbrains.kotlin.android") version "2.0.20" apply false
-
-    // Tambahkan ini supaya plugin ditemukan:
     id("org.jetbrains.kotlin.plugin.compose") version "2.0.20" apply false
+
+    // Google Services plugin (Kotlin DSL)
+    id("com.google.gms.google-services") version "4.4.2" apply false
 }
