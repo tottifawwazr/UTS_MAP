@@ -27,7 +27,11 @@ class FirestoreRepository(
     // ------------- Members -------------
     override fun observeMembers(): Flow<List<MemberEntity>> = callbackFlow {
         val reg = membersCol.orderBy("name", Query.Direction.ASCENDING)
-            .addSnapshotListener { snap, _ ->
+            .addSnapshotListener { snap, error ->
+                if(error != null) {
+                    close(error)
+                    return@addSnapshotListener
+                }
                 val list = snap?.documents?.mapNotNull { d ->
                     val id = d.getLong("id")?.toLong() ?: return@mapNotNull null
                     val name = d.getString("name") ?: return@mapNotNull null
